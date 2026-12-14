@@ -207,16 +207,7 @@ const fashionBatch1 = [
     },
 
     // KIDS' CLOTHING
-    {
-        title: "Kids Cartoon Print T-Shirt",
-        description: "A soft and colorful T-shirt for children's everyday wear.",
-        price: 399,
-        category: "fashions",
-        image: "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=800",
-        discountPercentage: 5,
-        stock: 80,
-        brand: "Little Stars"
-    },
+   
     {
         title: "Kids Denim Dungarees",
         description: "Comfortable denim dungarees for playful everyday outfits.",
@@ -247,16 +238,7 @@ const fashionBatch1 = [
         stock: 26,
         brand: "Mini Club"
     },
-    {
-        title: "Kids Printed Pajama Set",
-        description: "A soft printed pajama set for comfortable sleepwear.",
-        price: 599,
-        category: "fashions",
-        image: "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=800",
-        discountPercentage: 6,
-        stock: 50,
-        brand: "Sleepy Kids"
-    },
+   
     {
         title: "Kids School Wear Shirt",
         description: "A comfortable school shirt suitable for everyday use.",
@@ -277,16 +259,7 @@ const fashionBatch1 = [
         stock: 44,
         brand: "Tiny Trend"
     },
-    {
-        title: "Kids Party Wear Outfit",
-        description: "A smart party outfit for children's special occasions.",
-        price: 1599,
-        category: "fashions",
-        image: "https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=800",
-        discountPercentage: 14,
-        stock: 15,
-        brand: "Little Stars"
-    },
+   
 
     // MEN'S FOOTWEAR
     {
@@ -393,36 +366,9 @@ const fashionBatch1 = [
     },
 
     // KIDS' FOOTWEAR
-    {
-        title: "Kids Velcro Sports Shoes",
-        description: "Easy-to-wear sports shoes with convenient Velcro fastening.",
-        price: 899,
-        category: "fashions",
-        image: "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=800",
-        discountPercentage: 8,
-        stock: 45,
-        brand: "Campus"
-    },
-    {
-        title: "Kids Colorful Casual Sneakers",
-        description: "Colorful casual sneakers for children's daily activities.",
-        price: 799,
-        category: "fashions",
-        image: "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=800",
-        discountPercentage: 6,
-        stock: 50,
-        brand: "Sparx"
-    },
-    {
-        title: "Kids School Shoes",
-        description: "Durable school shoes designed for everyday school use.",
-        price: 699,
-        category: "fashions",
-        image: "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=800",
-        discountPercentage: 5,
-        stock: 60,
-        brand: "Bata"
-    },
+   
+   
+   
     {
         title: "Kids Summer Sandals",
         description: "Lightweight sandals for comfortable summer activities.",
