@@ -29,12 +29,19 @@ app.get("/", (req, res) => {
     });
 });
 
+ app.get("/health", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "MyShop API is working"
+  });
+});
+
 // Start Server
 const startServer = async () => {
     try {
         await connectDB();
 
-        const PORT = process.env.PORT || 3200;
+        const PORT = process.env.PORT || 3000;
 
         app.listen(PORT, "0.0.0.0", () => {
             console.log(`Server running on port ${PORT}`);
